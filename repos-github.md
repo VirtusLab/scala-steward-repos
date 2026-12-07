@@ -1313,6 +1313,7 @@
 - windymelt/ak4-lambda
 - windymelt/cdp-scala
 - windymelt/comport
+- windymelt/scala-maven-central-pgp-key-bootstrap
 - windymelt/z3s
 - windymelt/zmm
 - wiringbits/my-photo-timeline
