@@ -829,7 +829,6 @@
 - openzipkin/zipkin-finagle
 - open-electrons/open-electrons-templates
 - optics-dev/Monocle
-- orbeon/orbeon-forms
 - ossuminc/riddl
 - otus-load/gatling-sampler
 - outwatch/example
