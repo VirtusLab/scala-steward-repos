@@ -952,6 +952,7 @@
 - rcmartins/blinky
 - reactivecore/datacomparison
 - reactivecore/kreuzberg
+- reactivecore/native-io
 - reactivecore/usql
 - regadas/sbt-socco
 - regadas/socco-ng
