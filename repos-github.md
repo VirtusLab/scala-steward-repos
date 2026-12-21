@@ -839,7 +839,6 @@
 - paulbutcher/ScalaMock
 - pbernet/akka_streams_tutorial
 - peregin/gps-overlay-on-video
-- peregin/velocorner.com
 - peterstorm/scala3-template
 - phdoerfler/enni
 - phdoerfler/latex-scanner
