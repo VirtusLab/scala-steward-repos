@@ -1177,6 +1177,7 @@
 - slick/slick-cats
 - slick/slick-codegen-example
 - slick/slick-multidb
+- slick/slick-pg
 - slick/slick-plainsql
 - slick/slick-testkit-example
 - soundcloud/twinagle
